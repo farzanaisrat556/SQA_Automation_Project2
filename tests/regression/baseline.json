@@ -1,0 +1,279 @@
+{
+  "version": "20.3.0",
+  "products": [
+    {
+      "id": 1,
+      "name": "Apple Juice (1000ml)",
+      "price": 1.99
+    },
+    {
+      "id": 2,
+      "name": "Orange Juice (1000ml)",
+      "price": 2.99
+    },
+    {
+      "id": 3,
+      "name": "Eggfruit Juice (500ml)",
+      "price": 8.99
+    },
+    {
+      "id": 4,
+      "name": "Raspberry Juice (1000ml)",
+      "price": 4.99
+    },
+    {
+      "id": 5,
+      "name": "Lemon Juice (500ml)",
+      "price": 2.99
+    },
+    {
+      "id": 6,
+      "name": "Banana Juice (1000ml)",
+      "price": 1.99
+    },
+    {
+      "id": 7,
+      "name": "OWASP Juice Shop T-Shirt",
+      "price": 22.49
+    },
+    {
+      "id": 8,
+      "name": "OWASP Juice Shop CTF Girlie-Shirt",
+      "price": 22.49
+    },
+    {
+      "id": 9,
+      "name": "OWASP SSL Advanced Forensic Tool (O-Saft)",
+      "price": 0.01
+    },
+    {
+      "id": 13,
+      "name": "OWASP Juice Shop Iron-Ons (16pcs)",
+      "price": 14.99
+    },
+    {
+      "id": 14,
+      "name": "OWASP Juice Shop Magnets (16pcs)",
+      "price": 15.99
+    },
+    {
+      "id": 15,
+      "name": "OWASP Juice Shop Sticker Page",
+      "price": 9.99
+    },
+    {
+      "id": 16,
+      "name": "OWASP Juice Shop Sticker Single",
+      "price": 4.99
+    },
+    {
+      "id": 17,
+      "name": "OWASP Juice Shop Temporary Tattoos (16pcs)",
+      "price": 14.99
+    },
+    {
+      "id": 18,
+      "name": "OWASP Juice Shop Mug",
+      "price": 21.99
+    },
+    {
+      "id": 19,
+      "name": "OWASP Juice Shop Hoodie",
+      "price": 49.99
+    },
+    {
+      "id": 20,
+      "name": "OWASP Juice Shop-CTF Velcro Patch",
+      "price": 2.92
+    },
+    {
+      "id": 21,
+      "name": "Woodruff Syrup \"Forest Master X-Treme\"",
+      "price": 6.99
+    },
+    {
+      "id": 22,
+      "name": "Green Smoothie",
+      "price": 1.99
+    },
+    {
+      "id": 23,
+      "name": "Quince Juice (1000ml)",
+      "price": 4.99
+    },
+    {
+      "id": 24,
+      "name": "Apple Pomace",
+      "price": 0.89
+    },
+    {
+      "id": 25,
+      "name": "Fruit Press",
+      "price": 89.99
+    },
+    {
+      "id": 26,
+      "name": "OWASP Juice Shop Logo (3D-printed)",
+      "price": 99.99
+    },
+    {
+      "id": 29,
+      "name": "Strawberry Juice (500ml)",
+      "price": 3.99
+    },
+    {
+      "id": 30,
+      "name": "Carrot Juice (1000ml)",
+      "price": 2.99
+    },
+    {
+      "id": 32,
+      "name": "Pwning OWASP Juice Shop",
+      "price": 5.99
+    },
+    {
+      "id": 33,
+      "name": "Melon Bike (Comeback-Product 2018 Edition)",
+      "price": 2999
+    },
+    {
+      "id": 34,
+      "name": "OWASP Juice Shop Coaster (10pcs)",
+      "price": 19.99
+    },
+    {
+      "id": 35,
+      "name": "OWASP Snakes and Ladders - Web Applications",
+      "price": 0.01
+    },
+    {
+      "id": 36,
+      "name": "OWASP Snakes and Ladders - Mobile Apps",
+      "price": 0.01
+    },
+    {
+      "id": 37,
+      "name": "OWASP Juice Shop Holographic Sticker",
+      "price": 2
+    },
+    {
+      "id": 38,
+      "name": "OWASP Juice Shop \"King of the Hill\" Facemask",
+      "price": 13.49
+    },
+    {
+      "id": 41,
+      "name": "Juice Shop \"Permafrost\" 2020 Edition",
+      "price": 9999.99
+    },
+    {
+      "id": 42,
+      "name": "Best Juice Shop Salesman Artwork",
+      "price": 5000
+    },
+    {
+      "id": 43,
+      "name": "OWASP Juice Shop Card (non-foil)",
+      "price": 1000
+    },
+    {
+      "id": 45,
+      "name": "OWASP Juice Shop LEGO™ Tower",
+      "price": 799
+    },
+    {
+      "id": 47,
+      "name": "Pineapple Juice (1000ml)",
+      "price": 2.99
+    },
+    {
+      "id": 48,
+      "name": "Melon Juice (1000ml)",
+      "price": 2.49
+    },
+    {
+      "id": 49,
+      "name": "Grape Juice (1000ml)",
+      "price": 2.99
+    },
+    {
+      "id": 50,
+      "name": "Dragonfruit Juice (500ml)",
+      "price": 3.99
+    },
+    {
+      "id": 51,
+      "name": "Berry Juice (1000ml)",
+      "price": 3.49
+    },
+    {
+      "id": 52,
+      "name": "Basil Smoothie",
+      "price": 2.99
+    },
+    {
+      "id": 53,
+      "name": "Bragă (500ml)",
+      "price": 2.49
+    },
+    {
+      "id": 54,
+      "name": "Elderflower Cordial (500ml)",
+      "price": 3.29
+    },
+    {
+      "id": 55,
+      "name": "Sea Buckthorn Juice (500ml)",
+      "price": 3.99
+    },
+    {
+      "id": 56,
+      "name": "Pomegranate Drink (500ml)",
+      "price": 4.49
+    },
+    {
+      "id": 57,
+      "name": "SQA probe sqa.ff6f4caa",
+      "price": 1
+    }
+  ],
+  "product_fields": [
+    "alternateImages",
+    "createdAt",
+    "deletedAt",
+    "deluxePrice",
+    "description",
+    "id",
+    "image",
+    "name",
+    "price",
+    "updatedAt"
+  ],
+  "delivery_methods": [
+    {
+      "name": "Fast Delivery",
+      "price": 0.5,
+      "eta": 3
+    },
+    {
+      "name": "One Day Delivery",
+      "price": 0.99,
+      "eta": 1
+    },
+    {
+      "name": "Standard Delivery",
+      "price": 0,
+      "eta": 5
+    }
+  ],
+  "security_question_count": 14,
+  "status_codes": {
+    "GET /": 200,
+    "GET /api/Products/1": 200,
+    "GET /api/Products/999999": 404,
+    "GET /rest/basket/1 (anonymous)": 401,
+    "GET /api/Users (anonymous)": 401,
+    "POST /rest/user/login (wrong)": 401
+  },
+  "captured_at": "2026-12-02T20:49:27"
+}
