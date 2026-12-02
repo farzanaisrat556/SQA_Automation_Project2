@@ -1,6 +1,6 @@
 # SQA Automation Project: OWASP Juice Shop
 
-An MSc-level Software Quality Assurance project that tests the real **OWASP Juice Shop** web shop with
+An  Software Quality Assurance project that tests the real **OWASP Juice Shop** web shop with
 automated and manual techniques: unit, API, integration, browser (Selenium and Playwright), design-technique
 suites (boundary, equivalence, decision table, state transition, path), smoke/sanity/regression, data quality,
 batch, performance (k6), accessibility, usability, compatibility, reliability, deployment and security-related checks.
